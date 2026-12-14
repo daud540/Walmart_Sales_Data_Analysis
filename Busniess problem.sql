@@ -1,0 +1,10 @@
+-- Business Problems
+-- Q.1 Find different payment method and number of transactions, number of qty sold.
+-- Q.2 Identify the highest-rated category in each branch, displaying the branch, category,AVG RATING.
+-- Q.3 Identify the busiest day for each branch based on the number of transactions.
+-- Q.4 Calculate the total quantity of items sold per payment method. List payment_method and total_quantity.
+-- Q.5 Determine the average, minimum, and maximum rating of category for each city.
+-- Q.6 Calculate the total profit for each category by considering total_profit as (unit_price * quantity * profit_margin). 
+-- Q.7 Determine the most common payment method for each Branch. 
+-- Q.8 Categorize sales into 3 group MORNING, AFTERNOON, EVENING find out each of the shift and number of invoices.
+-- Q.9 Identify 5 branch with highest decrese ratio in revevenue compare to last year(current year 2023 and last year 2022).
